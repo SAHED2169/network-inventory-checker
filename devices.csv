@@ -1,0 +1,8 @@
+name,ip,type,location,port
+core-switch-01,192.168.1.1,switch,Server Room,22
+access-switch-01,192.168.1.2,switch,Floor 1,22
+firewall-01,192.168.1.254,firewall,Server Room,443
+linux-server-01,192.168.10.10,server,Server Room,22
+win-server-01,192.168.10.11,server,Server Room,3389
+printer-01,192.168.20.5,printer,Floor 2,9100
+localhost-test,127.0.0.1,test,Local,22
